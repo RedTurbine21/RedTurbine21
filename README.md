@@ -1,16 +1,24 @@
-## Hi there 👋
+# Sup, I'm RedTurbine21 🚀
 
-<!--
-**RedTurbine21/RedTurbine21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code. Coffee. Repeat. Frontend developer.
 
-Here are some ideas to get you started:
+> Software developer | C++. Exploring functional programming. Enjoys blogging. Lithuanian, Korean & a bit of French.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Perl` · `Zig` · `Lua` · `Haskell` · `Go & PostgreSQL` · `Python & Flask` · `Scala`
+
+### About me
+
+- ⚡ Enjoys skiing
+- 🌱 Learning Hungarian and Finnish
+- 🔭 Currently building a self-hosted dashboard
+- 🎯 Interested in self-hosting and developer tooling
+
+### When I'm not coding
+
+- Enjoys drums
+- Always up for a good book recommendation
+
+### Currently
+
+- 📚 Learning Elixir and Ruby
+- 🔨 Building a local-first app
